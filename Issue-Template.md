@@ -12,7 +12,7 @@ The actual behavior of the project.
 Expected behavior of the project.
 
 ## Any logs, error output, etc?
-(If it’s long, please paste to https://ghostbin.com/ and insert the link here.)
+Error messages, output changes, etc.
 
 ## Any other comments?
 Details you would like to mention.
