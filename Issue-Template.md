@@ -1,21 +1,43 @@
 # Issue Template
 
-(Thanks for reporting an issue! Please make sure you view the issue guidelines, then fill out the questions below.)
+# Prerequisites
 
-## What are the steps to reproduce this issue?
-Let us know how to reproduce the issue.
+Please answer the following questions for yourself before submitting an issue. **YOU MAY DELETE THE PREREQUISITES SECTION.**
 
-## What happens?
-The actual behavior of the project.
+- [ ] I am running the latest version
+- [ ] I checked the documentation and found no answer
+- [ ] I checked to make sure that this issue has not already been filed
+- [ ] I'm reporting the issue to the correct repository (for multi-repository projects)
 
-## What were you expecting to happen?
-Expected behavior of the project.
+# Expected Behavior
 
-## Any logs, error output, etc?
-Error messages, output changes, etc.
+Please describe the behavior you are expecting
 
-## Any other comments?
-Details you would like to mention.
+# Current Behavior
 
-## What versions of the project are you using?
-Project version and other library versions that might be involved in the issue.
+What is the current behavior?
+
+# Failure Information (for bugs)
+
+Please help provide information about the failure if this is a bug. If it is not a bug, please remove the rest of this template.
+
+## Steps to Reproduce
+
+Please provide detailed steps for reproducing the issue.
+
+1. step 1
+2. step 2
+3. you get it...
+
+## Context
+
+Please provide any relevant information about your setup. This is important in case the issue is not reproducible except for under certain conditions.
+
+* Firmware Version:
+* Operating System:
+* SDK version:
+* Toolchain version:
+
+## Failure Logs
+
+Please include any relevant log snippets or files here.
