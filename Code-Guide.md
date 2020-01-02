@@ -10,3 +10,17 @@ To maintain the coding standard these guidelines are to be **strictly** followed
 - Counter: should start with 'counter_'. Example: 'counter_items_in_store'
 - Variable: as per PEP 8/eslint-config-airbnb convention
 - Function: as per PEP 8/eslint-config-airbnb convention 
+
+## Client Side Convention
+
+### Component File and Components:
+
+- Follow PascalCase for component files and components.
+
+```javascript
+ComponentName.jsx
+
+class ComponentName
+
+export default ComponentName
+```
