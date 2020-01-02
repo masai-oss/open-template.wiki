@@ -22,9 +22,9 @@ Never made an open source contribution before? Wondering how contributions work 
 
 ```git fetch upstream```
 
-```git checkout master```
+```git checkout <branch-name-here>```
 
-```git merge upstream/master```
+```git merge upstream/<branch-name-here>```
 
 For more detailson sync go to [this](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/syncing-a-fork) page
 
