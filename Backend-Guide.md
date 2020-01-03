@@ -1,22 +1,21 @@
-# Backend Guide
+# Back-end Guide
 
 ## Requirements
 1. Setup the database server based on the project requirement
 
-After cloning follow the steps to setup
-1. Create virtual environment with Pipenv/virtualenv for python 3.7.3 (or higher)
-2. ```pip install -r requirements.txt```
+### After cloning follow the steps to setup
+
+1. Create virtual environment with `pipenv/virtualenv` for python version 3.7.3 (or higher)
+2. Activate the virtual environment `source <virtual_environment_name>/bin/activate`
+3. `pip install -r requirements.txt`
 
 ### To start the server
 ``` python manage.py run ```
 
-### To change the DB settings 
-1. Open the settings.py in the root folder
-2. Check the database for URI
-``` mysql+(pymysql/mysqldb)://user:password@hostname:[port]/database```
-3. Change the database server URI in SQLALCHEMY_DATABASE_URI based on the development env and the selected database server
+
 
 ### To add the models
+
 1. Create {model}.py files in the models folder
 
    Example
@@ -43,7 +42,7 @@ After cloning follow the steps to setup
        password_hash = db.Column(db.String(100))
    ```
 
-2. import the same file in the models/__ init__.py 
+2. import the same file in the `models/__init__.py` 
 
    ##### Example
 
@@ -54,16 +53,26 @@ After cloning follow the steps to setup
 
 3. run the db migrate and upgrade command again
 
-### To migrate the databsae
+### To migrate the database
 
-#### To create the migration folder
-1. python manage.py db init
+##### To change the DB settings
 
-#### To migrate the models
-2. python manage.py db stamp head
-2. python manage.py db migrate
-3. python manage.py db upgrade
+1. Create data-base in respective server
+2. Open the `settings.py` in the src/server/app/main/ folder
+3. Change the database URI in `SQLALCHEMY_DATABASE_URI` based on the development env
 
+##### To create migrations folder
+
+1. `python manage.py db init`
+
+##### To make the migrations
+
+1. `python manage.py db stamp head`
+2. `python manage.py migrate`
+3. `python manage.py db upgrade`
+4. make a migration every time you make a change to the models
+
+P.S: To make the migrations easier use `make migrate` command
 
 
 ### To create the routes
@@ -122,7 +131,7 @@ After cloning follow the steps to setup
 
    
 
-2. import the file into routes/__ init__.py
+2. import the file into `routes/__init__.py`
 
 3. if the routes are blueprint then register the blueprint under 'register_blueprints' function in the init.py files
 
@@ -212,7 +221,7 @@ def get_all_users():
 
 
 
-### To create the utils functionality
+### To create the utility functionality
 Add the utility functions in the 'utils' folder.
 
 ##### Example
@@ -240,9 +249,12 @@ def get_github_token():
         return g.access_token
 
 ```
+### To use OAuth in the application
+
+Add the required tokens/credentials as specified under `SECRET_KEYS` in `settings.py` to environment variables.
+
 
 ### To create logs
-
 1. import current_app from flask
 
 2. log messages based on the level of logs
