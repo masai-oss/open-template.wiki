@@ -66,7 +66,7 @@
 ##### To make the migrations
 
 1. `python manage.py db stamp head`
-2. `python manage.py migrate`
+2. `python manage.py db migrate`
 3. `python manage.py db upgrade`
 4. make a migration every time you make a change to the models
 
